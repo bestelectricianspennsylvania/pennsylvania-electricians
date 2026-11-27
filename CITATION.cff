@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "Pennsylvania electricians: open ranking data"
+type: dataset
+authors:
+  - name: "Best Electricians Pennsylvania"
+    website: "https://bestelectricianspennsylvania.com/"
+url: "https://bestelectricianspennsylvania.com/open-data/"
+repository-code: "https://github.com/bestelectricianspennsylvania/pennsylvania-electricians"
+version: "v1.5"
+date-released: "2026-11-14"
